@@ -1,0 +1,4 @@
+M104 S[first_layer_temperature_[foo]] ; set temp
+{if num_extruders > 1}T{bar}{else}T0{endif}
+{local x = temperature[foo] * 2; x + nozzle_diameter[1]}
+G1 Z{layer_height * 3} F{int(1200 / 2)}

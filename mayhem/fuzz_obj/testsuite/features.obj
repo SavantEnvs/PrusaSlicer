@@ -1,0 +1,15 @@
+mtllib a.mtl
+o Obj1
+g grp
+s 1
+usemtl red
+v 0 0 0
+v 1 0 0 1
+v 0 1 0
+vt 0.5 0.5
+vn 0 0 1
+vp 0.1 0.2
+f 1/1/1 2/1/1 3/1/1
+f -3 -2 -1
+s off
+f 1//1 2//1 3//1

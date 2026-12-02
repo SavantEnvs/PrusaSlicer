@@ -1,0 +1,1 @@
+printer_model == "MK4S" and nozzle_diameter >= 0.4 or not single_extruder_multi_material

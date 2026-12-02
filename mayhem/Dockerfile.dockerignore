@@ -1,0 +1,4 @@
+# Keep the whole repo (incl. .git) in the context; prune only local build outputs.
+mayhem/out
+/fuzz_*
+/crash-*

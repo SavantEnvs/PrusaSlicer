@@ -1,0 +1,9 @@
+project: savantenvs/PrusaSlicer
+target: fuzz_gcode_processor
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gcode_processor/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gcode_processor
+    libfuzzer: true
+    timeout: 5
